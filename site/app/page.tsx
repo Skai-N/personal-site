@@ -811,14 +811,14 @@ export default function Home() {
               <p>Hey, I&apos;m <strong>Skai</strong>! 🤙 </p>
 
               <p>
-                As a junior studying <strong>computer science</strong> and <strong>entrepreneurship</strong> at <strong>Cornell
+                As a senior studying <strong>computer science</strong> and <strong>entrepreneurship</strong> at <strong>Cornell
                 University</strong>, I&apos;m passionate about using technology and innovation to <strong>solve
                 complex issues</strong>!
               </p>
 
               <p>
-                My interests include <strong>distributed systems</strong>, 
-                <strong> machine learning</strong>, and <strong>entrepreneurship</strong>.
+                My interests include <strong>AI systems</strong>, 
+                <strong> infrastructure</strong>, <strong> distributed systems</strong>, and <strong>entrepreneurship</strong>.
               </p>
 
               <p>
@@ -828,7 +828,7 @@ export default function Home() {
               </p>
 
               <p>
-                Feel free to <strong>contact me</strong> at <strong>san82 [at] cornell [dot] edu</strong>!
+                Feel free to <strong>contact me</strong> at <strong>san82</strong> [at] <strong>cornell</strong> [dot] <strong>edu</strong>!
               </p>
             </div>
           </div>
