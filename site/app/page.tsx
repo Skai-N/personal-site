@@ -214,7 +214,7 @@ const EXPERIENCE: ExperienceItem[] = [
     role: "Software Engineer Intern",
     company: "Google",
     period: "Aug 2026 – Nov 2026",
-    team: "Google Core",
+    team: "AI Foundations",
     logo: "/logos/google.jpeg",
     details: "Coming soon in Fall 2026...",
     bullets: [],
@@ -226,7 +226,24 @@ const EXPERIENCE: ExperienceItem[] = [
     team: "Suppliers",
     logo: "/logos/meta.jpeg",
     details: "Coming soon in Summer 2026...",
-    bullets: [],
+    bullets: [
+      <>
+        Developed duplicate support case detection system using <Emphasis>PHP</Emphasis> and <Emphasis>Thrift</Emphasis>,{" "}
+        projected to save <Emphasis>~600</Emphasis> hours per year
+      </>,
+      <>
+        Refactored page data querying with <Emphasis>GraphQL</Emphasis> pagination, <Emphasis>reducing</Emphasis>{" "}
+        latency by <Emphasis>4x</Emphasis> across <Emphasis>16,000+</Emphasis> monthly cases
+      </>,
+      <>
+        Built hotkey to switch workstream in <Emphasis>multi-agent</Emphasis> orchestration tool, <Emphasis>minimizing</Emphasis>{" "}
+        context switching time by <Emphasis>80%</Emphasis>
+      </>,
+      <>
+        Created Claude Code plugin to streamline <Emphasis>code review</Emphasis> process, <Emphasis>decreasing</Emphasis>{" "}
+        time to ship by <Emphasis>~4 hours each week</Emphasis>
+      </>,
+    ],
   },
   {
     role: "Software Engineer Intern",
