@@ -468,6 +468,30 @@ function ProjectModal({
 
 const PROJECTS: ProjectItem[] = [
   {
+    title: "Mini Inference",
+    tech: "PyTorch, Triton, Python",
+    description: "Mini inference engine written in PyTorch and Triton, serving Qwen2.5 with continuous batching and KV caching.",
+    link: "Currently under development",
+    github: "https://github.com/Skai-N/mini-inference",
+    bullets: [
+      <>
+        Built inference engine using <Emphasis>PyTorch</Emphasis> and <Emphasis>FastAPI</Emphasis>, supporting <Emphasis>Qwen2.5-0.5B</Emphasis>{" "}
+        with RoPE, RMSNorm, and Grouped Query Attention kernels
+      </>,
+      <>
+        Benchmarked baseline engine on an NVIDIA GTX 1660 Ti with <Emphasis>continuous batching</Emphasis> and prefix recomputation,{" "}
+        achieving a <Emphasis>throughput</Emphasis> of <Emphasis>11.7 tok/s</Emphasis>
+      </>,
+      <>
+        Implemented <Emphasis>continuous KV caching</Emphasis> with preallocated tensors in <Emphasis>PyTorch</Emphasis>,{" "}
+        <Emphasis>increasing</Emphasis> throughput by <Emphasis>over 2x</Emphasis> to reach <Emphasis>25.6 tok/s</Emphasis>
+      </>,
+      <>
+        Adding paged KV caching, paged attention, and fused operators in Triton
+      </>,
+    ],
+  },
+  {
     title: "GitDistributed",
     tech: "C++, TCP Networking, Distributed Systems",
     description: "C++ implementation of essential Git commands, featuring a distributed remote server replicated via the Primary-Backup model.",
