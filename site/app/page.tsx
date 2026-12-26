@@ -216,8 +216,24 @@ const EXPERIENCE: ExperienceItem[] = [
     period: "Aug 2026 – Nov 2026",
     team: "AI Foundations",
     logo: "/logos/google.jpeg",
-    details: "Coming soon in Fall 2026...",
-    bullets: [],
+    bullets: [
+      <>
+        Implemented storage of image, file, and video data in <Emphasis>C++</Emphasis>, <Emphasis>enabling</Emphasis>{" "}
+        long-term <Emphasis>multimodal memories</Emphasis> for <Emphasis>Gemini</Emphasis>
+      </>,
+      <>
+        Built CI check for canary race condition, <Emphasis>reducing</Emphasis> rollbacks by <Emphasis>90%</Emphasis>{" "}
+        and client onboard <Emphasis>time</Emphasis> from <Emphasis>weeks</Emphasis> to <Emphasis>days</Emphasis>
+      </>,
+      <>
+        Architected <Emphasis>asynchronous</Emphasis> image <Emphasis>embedding</Emphasis> system, <Emphasis>enabling</Emphasis>{" "}
+        multimodal <Emphasis>semantic search</Emphasis> to serve <Emphasis>10M req/s</Emphasis>
+      </>,
+      <>
+        Integrated image storage with <Emphasis>post processing</Emphasis> to remove <Emphasis>sensitive</Emphasis>{" "}
+        metadata, meeting <Emphasis>100%</Emphasis> of <Emphasis>compliance</Emphasis> needs
+      </>,
+    ],
   },
   {
     role: "Software Engineer Intern",
