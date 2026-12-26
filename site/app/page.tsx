@@ -225,7 +225,6 @@ const EXPERIENCE: ExperienceItem[] = [
     period: "May 2026 – Aug 2026",
     team: "Suppliers",
     logo: "/logos/meta.jpeg",
-    details: "Coming soon in Summer 2026...",
     bullets: [
       <>
         Developed duplicate support case detection system using <Emphasis>PHP</Emphasis> and <Emphasis>Thrift</Emphasis>,{" "}
