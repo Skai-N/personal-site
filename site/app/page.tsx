@@ -369,9 +369,17 @@ function ProjectCard({
 function ProjectModal({
   project,
   onClose,
+  onPrevious,
+  onNext,
+  currentIndex,
+  total,
 }: {
   project: ProjectItem;
   onClose: () => void;
+  onPrevious: () => void;
+  onNext: () => void;
+  currentIndex: number;
+  total: number;
 }) {
   return (
     <div
@@ -394,7 +402,25 @@ function ProjectModal({
           ×
         </button>
 
-        <div className="grid gap-6 pr-10 md:grid-cols-[360px_1fr] md:gap-0 md:pr-0">
+        <button
+          type="button"
+          onClick={onPrevious}
+          aria-label="Previous project"
+          className="contact-link absolute left-4 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-surface text-muted"
+        >
+          <MdChevronLeft className="h-5 w-5" aria-hidden="true" />
+        </button>
+
+        <button
+          type="button"
+          onClick={onNext}
+          aria-label="Next project"
+          className="contact-link absolute right-4 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-surface text-muted"
+        >
+          <MdChevronRight className="h-5 w-5" aria-hidden="true" />
+        </button>
+
+        <div className="grid gap-6 px-12 md:grid-cols-[360px_1fr] md:gap-0">
           <div className="flex min-h-64 flex-col justify-center gap-4 md:pr-6">
             <div>
               <p className="mb-2 text-xs font-medium uppercase tracking-wider text-muted">
@@ -461,6 +487,10 @@ function ProjectModal({
             )}
           </div>
         </div>
+
+        <p className="mt-5 text-center text-xs font-medium text-muted">
+          {currentIndex + 1} / {total}
+        </p>
       </div>
     </div>
   );
@@ -784,6 +814,18 @@ export default function Home() {
     );
   };
 
+  const showPreviousProject = () => {
+    setSelectedProjectIndex((current) =>
+      current === null ? current : (current - 1 + PROJECTS.length) % PROJECTS.length
+    );
+  };
+
+  const showNextProject = () => {
+    setSelectedProjectIndex((current) =>
+      current === null ? current : (current + 1) % PROJECTS.length
+    );
+  };
+
   return (
     <div className="flex flex-col flex-1 bg-background font-sans">
       {/* ─── Navbar ─────────────────────────── */}
@@ -1063,6 +1105,10 @@ export default function Home() {
         <ProjectModal
           project={selectedProject}
           onClose={() => setSelectedProjectIndex(null)}
+          onPrevious={showPreviousProject}
+          onNext={showNextProject}
+          currentIndex={selectedProjectIndex ?? 0}
+          total={PROJECTS.length}
         />
       )}
     </div>
