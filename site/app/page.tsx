@@ -924,13 +924,15 @@ export default function Home() {
 
         {/* ─── Projects ──────────────────────── */}
         <section id="projects">
-          <div className="mx-auto max-w-4xl px-6 py-20">
-            <div className="section-divider" />
-            <h2 className="mb-12 text-2xl font-semibold tracking-tight text-foreground">
-              Projects
-            </h2>
+          <div className="mx-auto max-w-6xl px-6 py-20">
+            <div className="mx-auto max-w-4xl">
+              <div className="section-divider" />
+              <h2 className="mb-12 text-2xl font-semibold tracking-tight text-foreground">
+                Projects
+              </h2>
+            </div>
 
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+            <div className="grid gap-6 md:grid-cols-3">
               {PROJECTS.map((project, i) => (
                 <ProjectCard
                   key={project.title}
